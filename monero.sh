@@ -1,0 +1,1 @@
+sudo nice -n -20 ./xmrig -o pool.supportxmr.com:7777 -u 87uakGeC6HSUwNnzUsPGufhPbDzioYBv8fGr8drYXqcMUWfk7YRbSKU8Yy9PrkUTq17oKqxdJ3NTFC8WhRSbvXAu6XhTQjQ -algo=rx/0 --threads=8   --randomx-1gb-pages     --cpu-priority=5
